@@ -1,29 +1,33 @@
 # Kiro
 
-**Ton PC Windows, en liquid glass.**
+**Windows reste Windows. Kiro ajoute ce qui lui manque.**
 
-Kiro est une interface pour Windows : tes vrais fichiers, tes vraies applications et ton vrai bureau, avec une esthétique propre, moderne et adulte. Un seul fichier `.exe`, rien à installer.
+Kiro ne remplace plus ton interface Windows. Il ajoute seulement deux choses, en liquid glass propre et adulte :
+
+- **La pilule Dynamic Island** en haut de l'écran, avec l'IA « Dis Kiro »
+- **Les mini carrés transparents** sur le bureau : des dossiers d'applications façon iPhone
+
+Pas de dock imposé, pas de widgets imposés, ta barre des tâches et ton bureau restent les tiens. Un seul fichier `.exe`, rien à installer.
 
 ## Télécharger
+
+**Kiro 3.0 est en test sur le nouveau PC de Clément.** Le téléchargement public reste la 2.0 en attendant la validation de la 3.0.
 
 **[⬇ Télécharger Kiro 2.0](https://github.com/clement3430/kiro/releases/download/v2.0.0/Kiro.exe)**
 
 Au premier lancement, Windows peut afficher un écran bleu SmartScreen parce que l'application n'est pas encore signée : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
-## Ce que fait Kiro
+## Ce que fait Kiro 3.0
 
-- **Ton bureau, en plus beau** — tes icônes et tes fichiers Windows, alignés proprement, avec un menu clic droit complet.
-- **Un dock** — Fichiers, Safari, Réglages Kiro, Mail et Messages, épinglés en bas de l'écran.
-- **Des widgets à ta façon** — aucun widget au premier lancement : c'est toi qui les ajoutes avec **Ctrl+X**, tu les déplaces, les redimensionnes et les supprimes au clic droit.
-- **La pilule** — noir profond, discrète au repos, elle se déploie quand tu passes la souris dessus.
-- **« Dis Kiro »** — l'assistant vocal intégré : lance tes applications et tes jeux à la voix, demande un exposé et choisis de le voir se faire en direct ou en arrière-plan, enregistré en PDF ou LibreOffice où tu veux.
-- **Ta musique** — connecte ton compte Spotify depuis Kiro et retrouve tes playlists, même privées.
-- **Ton compte** — au premier lancement, Kiro adapte Mail, Messages et Photos à ton adresse (Google, iCloud ou Outlook). Ton mot de passe se tape uniquement sur le site officiel du service, jamais dans Kiro.
+- **La pilule** — heure au repos, elle se déploie au survol : date, musique en cours, et l'IA au clic ou avec Ctrl+Shift+K.
+- **« Dis Kiro »** — lance tes applications et tes jeux à la voix, demande un exposé en PDF ou LibreOffice.
+- **Les mini carrés** — crée tes dossiers façon iPhone, glisse tes applis dedans, clique pour ouvrir la grille.
+- **Clic droit** — masque ou réaffiche les icônes du bureau et les mini carrés, pour un bureau tout propre.
 - **Mises à jour** — **Ctrl+Z** vérifie et propose la dernière version.
 
 ## État du projet
 
-Kiro est en développement actif : la 2.0 vient de sortir avec l'assistant vocal « Dis Kiro ». Les retours et les bugs remontés par les premiers utilisateurs servent directement à améliorer les prochaines versions.
+Kiro est en développement actif. La 3.0 change de concept : au lieu de remplacer Windows, elle lui ajoute la pilule Dynamic Island et les dossiers façon iPhone. Test en cours, publication dès validation.
 
 ## Suivre le projet
 
